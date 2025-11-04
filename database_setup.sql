@@ -1,0 +1,9 @@
+USE `task_manager_db`;
+
+CREATE TABLE IF NOT EXISTS `tasks` (
+  `id` INT NOT NULL AUTO_INCREMENT,
+  `title` VARCHAR(255) NOT NULL,
+  `status` ENUM('To Do', 'In Progress', 'Done') NOT NULL DEFAULT 'To Do',
+  `created_at` TIMESTAMP NULL DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (`id`)
+);

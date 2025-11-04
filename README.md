@@ -1,30 +1,44 @@
-How to Run This Project
-Prerequisites
-Node.js and npm
+Task Management Board
+This is my task app project. It uses React for the frontend and Node.js for the backend.
 
-Visual Studio Code with the Live Server extension.
+It's a "Kanban" board with three columns: To Do, In Progress, and Done. You can add new tasks and move them between the columns.
 
-Setup Instructions
-You will need to run the backend server and the frontend website in two separate steps.
+Tech Used:
 
-Step 1: Start the Backend Server
+React
 
-Open a terminal (like CMD or the one in VS Code).
+Node.js
 
-Navigate into the /backend folder of this project.
+Express
 
-Run the command below to download the necessary code. You only have to do this once. npm install
+MySQL
 
-Now, start the server by running: node server.js
+How to Run It
+You need two terminals open at the same time.
 
-The terminal should say Server running on http://localhost:3000. Keep this terminal open!
+1. Database Setup (Do this once)
+Make sure MySQL is running (XAMPP or Workbench).
 
-Step 2: View the Website
+Create a new database called task_manager_db.
 
-In VS Code, open the /frontend folder.
+Run the database_setup.sql file to make the tasks table.
 
-Right-click on the index.html file.
+2. Run the Backend (Terminal 1)
+Go into the backend folder. cd backend
 
-Choose "Open with Live Server".
+Install the packages (only once). npm install
 
-Your browser will open the To-Do List app, and it will be fully functional.
+Make sure your .env file is in the backend folder and has your password.
+
+Start the server. node server.js
+
+It should say Connected to MySQL database!. Keep this running.
+
+3. Run the Frontend (Terminal 2)
+Open a new terminal and go into the frontend folder. cd frontend
+
+Install the packages (only once). npm install
+
+Start the React app. npm start
+
+This will open the app in your browser.
